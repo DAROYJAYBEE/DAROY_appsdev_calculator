@@ -1,0 +1,1 @@
+You are a senior software architect and UI/UX designer. Help me plan and build a modern calculator application from concept to deployment. Create a calculator that supports basic arithmetic, scientific functions, memory operations, history tracking, and theme customization. as a software engineer where you 
